@@ -1,3 +1,3 @@
-Welcome to the redeco wiki!
+Welcome to the Re:Deco wiki!
 
-More info coming soon!
+Re:Deco is a simple, vanilla inspired furniture mod.
