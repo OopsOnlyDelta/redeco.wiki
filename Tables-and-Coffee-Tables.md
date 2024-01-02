@@ -1,4 +1,5 @@
-Tables can be made out of all wood types.
+  Tables and Coffe Tables are simple and self explainatory.
 
-Tables connect to each other in every direction so you're able to create however large or dynamic of a table you want.
-However, tables of different wood types don't connect to each other.
+  They can connect to each other, but only to the same wood types.
+
+  Useful for desks, large tables and platforms.
