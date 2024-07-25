@@ -1,5 +1,5 @@
-  All of these blocks can be sat down on by right clicking.
+You can right click to sit on all of these.
 
-  All three can have upholstery applied them to add a splash of color!
+You can also upholster all of these by using the fabric item.
 
-  Chairs have an additional feature, by right clicking with a hammer, you can change the back design.
+Additionally, you can change the back design of chairs by using the Hammer.
