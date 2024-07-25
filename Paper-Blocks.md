@@ -6,5 +6,5 @@ You can change their design by right clicking with a:
 * Bamboo: Bamboo design.  
     
 
-***
-### Paper Lanters can be read about in All Lighting.
+# Paper Lanters
+can be read about in All Lighting.
