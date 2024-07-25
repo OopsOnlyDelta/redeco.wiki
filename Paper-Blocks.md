@@ -7,4 +7,4 @@ You can change their design by right clicking with a:
     
 
 # Paper Lanters
-can be read about in All Lighting.
+can be read about in [All Lighting.](https://github.com/OopsOnlyDelta/redeco/wiki/All-Lighting#stone-lanterns)
