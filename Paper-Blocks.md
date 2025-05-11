@@ -2,7 +2,7 @@
 You can change their design by right clicking with a:  
 * Stick, one time: horizontal bars.  
 * Stick, two times: square segments.  
-* Cherry Blossoms: Sakura design.  
+* Pink Petals: Sakura design.  
 * Bamboo: Bamboo design.  
     
 
